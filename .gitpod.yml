@@ -1,0 +1,9 @@
+image:
+  file: Dockerfile
+
+tasks:
+  - init: echo "Workspace ready"
+    command: bash
+ports:
+  - port: 11311   # Optionnel si tu veux exposer ROS Master
+    onOpen: open-preview
